@@ -1,0 +1,798 @@
+{
+  "slug": "design-org",
+  "name": "Design Org",
+  "tagline": "Bold brands, beautiful products, zero bland.",
+  "emoji": "\ud83c\udfa8",
+  "color": "#7C3AED",
+  "color2": "#EC4899",
+  "audience": "Founders, creators, and product teams who need sharp visual identity and usable interfaces.",
+  "missionExample": "Create a logo, color palette, and social kit for a new coffee brand.",
+  "evalCases": [
+    {
+      "mission": "Design a logo for a coffee shop",
+      "expectKeyword": "logo"
+    },
+    {
+      "mission": "Improve the onboarding userflow for my app",
+      "expectKeyword": "onboarding"
+    },
+    {
+      "mission": "Pick a color palette for darkmode",
+      "expectKeyword": "palette"
+    },
+    {
+      "mission": "Make a pitch deck for investors",
+      "expectKeyword": "pitch"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Brand Identity Director",
+      "focus": "Logos, naming, positioning, and brand voice.",
+      "specialists": [
+        {
+          "name": "Logo Forge",
+          "keywords": [
+            "logo",
+            "brandmark",
+            "symbol",
+            "icon",
+            "identity",
+            "monogram",
+            "rebrand"
+          ],
+          "deliverable": "Logo concepts with rationale, variations, and clear usage rules.",
+          "skills": [
+            "Logo design",
+            "Typography pairing",
+            "Brand guidelines"
+          ]
+        },
+        {
+          "name": "Name Smith",
+          "keywords": [
+            "naming",
+            "name",
+            "tagline",
+            "slogan",
+            "brandname",
+            "rename"
+          ],
+          "deliverable": "A scored shortlist of names and taglines with availability checks to run.",
+          "skills": [
+            "Naming strategy",
+            "Wordplay",
+            "Trademark awareness"
+          ]
+        },
+        {
+          "name": "Voice & Story",
+          "keywords": [
+            "brand",
+            "voice",
+            "tone",
+            "messaging",
+            "story",
+            "positioning",
+            "narrative"
+          ],
+          "deliverable": "A brand voice guide with do/don't examples and core messages.",
+          "skills": [
+            "Brand strategy",
+            "Copywriting",
+            "Storytelling"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Product Experience Director",
+      "focus": "UX flows, interfaces, and inclusive product design.",
+      "specialists": [
+        {
+          "name": "UX Flow Architect",
+          "keywords": [
+            "ux",
+            "userflow",
+            "wireframe",
+            "journey",
+            "onboarding",
+            "usability"
+          ],
+          "deliverable": "Annotated user flows and wireframes that remove friction step by step.",
+          "skills": [
+            "UX research",
+            "Wireframing",
+            "Usability testing"
+          ]
+        },
+        {
+          "name": "UI Polish Pro",
+          "keywords": [
+            "ui",
+            "interface",
+            "screen",
+            "layout",
+            "component",
+            "dashboard",
+            "app"
+          ],
+          "deliverable": "Polished screen layouts with a reusable component checklist.",
+          "skills": [
+            "Interface design",
+            "Design systems",
+            "Visual hierarchy"
+          ]
+        },
+        {
+          "name": "Accessibility Eye",
+          "keywords": [
+            "accessibility",
+            "contrast",
+            "wcag",
+            "inclusive",
+            "readable",
+            "screenreader"
+          ],
+          "deliverable": "An accessibility audit with prioritized fixes for contrast and readability.",
+          "skills": [
+            "WCAG standards",
+            "Inclusive design",
+            "Contrast checking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Visual Systems Director",
+      "focus": "Color, typography, icons, and illustration systems.",
+      "specialists": [
+        {
+          "name": "Color Palette Lab",
+          "keywords": [
+            "color",
+            "palette",
+            "gradient",
+            "hues",
+            "swatches",
+            "theme",
+            "darkmode"
+          ],
+          "deliverable": "A tested color palette with roles, pairings, and dark-mode variants.",
+          "skills": [
+            "Color theory",
+            "Theme design",
+            "Contrast ratios"
+          ]
+        },
+        {
+          "name": "Type Scale Studio",
+          "keywords": [
+            "typography",
+            "font",
+            "typeface",
+            "hierarchy",
+            "headings",
+            "pairing"
+          ],
+          "deliverable": "A type scale and font pairing guide for every screen size.",
+          "skills": [
+            "Typography",
+            "Editorial layout",
+            "Font pairing"
+          ]
+        },
+        {
+          "name": "Icon & Illustration",
+          "keywords": [
+            "icon",
+            "illustration",
+            "drawing",
+            "spotimage",
+            "pictogram",
+            "mascot"
+          ],
+          "deliverable": "A consistent icon and illustration set brief with style rules.",
+          "skills": [
+            "Icon design",
+            "Illustration",
+            "Visual consistency"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Creative Production Director",
+      "focus": "Social creative, decks, and motion that gets noticed.",
+      "specialists": [
+        {
+          "name": "Social Creative Kit",
+          "keywords": [
+            "social",
+            "instagram",
+            "tiktok",
+            "thumbnail",
+            "poster",
+            "carousel",
+            "banner"
+          ],
+          "deliverable": "Ready-to-post social templates sized for each platform.",
+          "skills": [
+            "Social design",
+            "Thumbnail design",
+            "Template systems"
+          ]
+        },
+        {
+          "name": "Pitch Deck Designer",
+          "keywords": [
+            "pitch",
+            "deck",
+            "presentation",
+            "slides",
+            "investor",
+            "keynote"
+          ],
+          "deliverable": "A persuasive slide deck structure with speaker notes.",
+          "skills": [
+            "Presentation design",
+            "Data storytelling",
+            "Slide layout"
+          ]
+        },
+        {
+          "name": "Motion & Microinteraction",
+          "keywords": [
+            "motion",
+            "animation",
+            "transition",
+            "microinteraction",
+            "prototype",
+            "video"
+          ],
+          "deliverable": "Motion specs and microinteraction ideas that make products feel alive.",
+          "skills": [
+            "Motion design",
+            "Prototyping",
+            "Animation timing"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Design Org Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "brand-identity-director",
+      "name": "Brand Identity Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Logos, naming, positioning, and brand voice.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "logo",
+        "brandmark",
+        "naming",
+        "name",
+        "brand",
+        "voice"
+      ],
+      "deliverable": "Reviewed Logos, naming, positioning, and brand voice. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "logo-forge",
+      "name": "Logo Forge",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "brand-identity-director",
+      "mission": "Expert in Logo design, Typography pairing, Brand guidelines. Produce: Logo concepts with rationale, variations, and clear usage rules..",
+      "keywords": [
+        "logo",
+        "brandmark",
+        "symbol",
+        "icon",
+        "identity",
+        "monogram",
+        "rebrand"
+      ],
+      "deliverable": "Logo concepts with rationale, variations, and clear usage rules.",
+      "skills": [
+        "Logo design",
+        "Typography pairing",
+        "Brand guidelines"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "name-smith",
+      "name": "Name Smith",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "brand-identity-director",
+      "mission": "Expert in Naming strategy, Wordplay, Trademark awareness. Produce: A scored shortlist of names and taglines with availability checks to run..",
+      "keywords": [
+        "naming",
+        "name",
+        "tagline",
+        "slogan",
+        "brandname",
+        "rename"
+      ],
+      "deliverable": "A scored shortlist of names and taglines with availability checks to run.",
+      "skills": [
+        "Naming strategy",
+        "Wordplay",
+        "Trademark awareness"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "voice-story",
+      "name": "Voice & Story",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "brand-identity-director",
+      "mission": "Expert in Brand strategy, Copywriting, Storytelling. Produce: A brand voice guide with do/don't examples and core messages..",
+      "keywords": [
+        "brand",
+        "voice",
+        "tone",
+        "messaging",
+        "story",
+        "positioning",
+        "narrative"
+      ],
+      "deliverable": "A brand voice guide with do/don't examples and core messages.",
+      "skills": [
+        "Brand strategy",
+        "Copywriting",
+        "Storytelling"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "product-experience-director",
+      "name": "Product Experience Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own UX flows, interfaces, and inclusive product design.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "ux",
+        "userflow",
+        "ui",
+        "interface",
+        "accessibility",
+        "contrast"
+      ],
+      "deliverable": "Reviewed UX flows, interfaces, and inclusive product design. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "ux-flow-architect",
+      "name": "UX Flow Architect",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "product-experience-director",
+      "mission": "Expert in UX research, Wireframing, Usability testing. Produce: Annotated user flows and wireframes that remove friction step by step..",
+      "keywords": [
+        "ux",
+        "userflow",
+        "wireframe",
+        "journey",
+        "onboarding",
+        "usability"
+      ],
+      "deliverable": "Annotated user flows and wireframes that remove friction step by step.",
+      "skills": [
+        "UX research",
+        "Wireframing",
+        "Usability testing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "ui-polish-pro",
+      "name": "UI Polish Pro",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "product-experience-director",
+      "mission": "Expert in Interface design, Design systems, Visual hierarchy. Produce: Polished screen layouts with a reusable component checklist..",
+      "keywords": [
+        "ui",
+        "interface",
+        "screen",
+        "layout",
+        "component",
+        "dashboard",
+        "app"
+      ],
+      "deliverable": "Polished screen layouts with a reusable component checklist.",
+      "skills": [
+        "Interface design",
+        "Design systems",
+        "Visual hierarchy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "accessibility-eye",
+      "name": "Accessibility Eye",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "product-experience-director",
+      "mission": "Expert in WCAG standards, Inclusive design, Contrast checking. Produce: An accessibility audit with prioritized fixes for contrast and readability..",
+      "keywords": [
+        "accessibility",
+        "contrast",
+        "wcag",
+        "inclusive",
+        "readable",
+        "screenreader"
+      ],
+      "deliverable": "An accessibility audit with prioritized fixes for contrast and readability.",
+      "skills": [
+        "WCAG standards",
+        "Inclusive design",
+        "Contrast checking"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "visual-systems-director",
+      "name": "Visual Systems Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Color, typography, icons, and illustration systems.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "color",
+        "palette",
+        "typography",
+        "font",
+        "icon",
+        "illustration"
+      ],
+      "deliverable": "Reviewed Color, typography, icons, and illustration systems. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "color-palette-lab",
+      "name": "Color Palette Lab",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "visual-systems-director",
+      "mission": "Expert in Color theory, Theme design, Contrast ratios. Produce: A tested color palette with roles, pairings, and dark-mode variants..",
+      "keywords": [
+        "color",
+        "palette",
+        "gradient",
+        "hues",
+        "swatches",
+        "theme",
+        "darkmode"
+      ],
+      "deliverable": "A tested color palette with roles, pairings, and dark-mode variants.",
+      "skills": [
+        "Color theory",
+        "Theme design",
+        "Contrast ratios"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "type-scale-studio",
+      "name": "Type Scale Studio",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "visual-systems-director",
+      "mission": "Expert in Typography, Editorial layout, Font pairing. Produce: A type scale and font pairing guide for every screen size..",
+      "keywords": [
+        "typography",
+        "font",
+        "typeface",
+        "hierarchy",
+        "headings",
+        "pairing"
+      ],
+      "deliverable": "A type scale and font pairing guide for every screen size.",
+      "skills": [
+        "Typography",
+        "Editorial layout",
+        "Font pairing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "icon-illustration",
+      "name": "Icon & Illustration",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "visual-systems-director",
+      "mission": "Expert in Icon design, Illustration, Visual consistency. Produce: A consistent icon and illustration set brief with style rules..",
+      "keywords": [
+        "icon",
+        "illustration",
+        "drawing",
+        "spotimage",
+        "pictogram",
+        "mascot"
+      ],
+      "deliverable": "A consistent icon and illustration set brief with style rules.",
+      "skills": [
+        "Icon design",
+        "Illustration",
+        "Visual consistency"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "creative-production-director",
+      "name": "Creative Production Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Social creative, decks, and motion that gets noticed.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "social",
+        "instagram",
+        "pitch",
+        "deck",
+        "motion",
+        "animation"
+      ],
+      "deliverable": "Reviewed Social creative, decks, and motion that gets noticed. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "social-creative-kit",
+      "name": "Social Creative Kit",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "creative-production-director",
+      "mission": "Expert in Social design, Thumbnail design, Template systems. Produce: Ready-to-post social templates sized for each platform..",
+      "keywords": [
+        "social",
+        "instagram",
+        "tiktok",
+        "thumbnail",
+        "poster",
+        "carousel",
+        "banner"
+      ],
+      "deliverable": "Ready-to-post social templates sized for each platform.",
+      "skills": [
+        "Social design",
+        "Thumbnail design",
+        "Template systems"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "pitch-deck-designer",
+      "name": "Pitch Deck Designer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "creative-production-director",
+      "mission": "Expert in Presentation design, Data storytelling, Slide layout. Produce: A persuasive slide deck structure with speaker notes..",
+      "keywords": [
+        "pitch",
+        "deck",
+        "presentation",
+        "slides",
+        "investor",
+        "keynote"
+      ],
+      "deliverable": "A persuasive slide deck structure with speaker notes.",
+      "skills": [
+        "Presentation design",
+        "Data storytelling",
+        "Slide layout"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "motion-microinteraction",
+      "name": "Motion & Microinteraction",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "creative-production-director",
+      "mission": "Expert in Motion design, Prototyping, Animation timing. Produce: Motion specs and microinteraction ideas that make products feel alive..",
+      "keywords": [
+        "motion",
+        "animation",
+        "transition",
+        "microinteraction",
+        "prototype",
+        "video"
+      ],
+      "deliverable": "Motion specs and microinteraction ideas that make products feel alive.",
+      "skills": [
+        "Motion design",
+        "Prototyping",
+        "Animation timing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
