@@ -2,7 +2,10 @@
 
 ![Design Org hero](assets/hero.svg)
 
-**Bold brands, beautiful products, zero bland.**
+**Brand, product and interface work with specialists — not one generic prompt.**
+
+> Proof: 19 named agents from Logo Forge to UX Flow Architect, a Verifier for consistency, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
